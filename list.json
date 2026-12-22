@@ -6,7 +6,7 @@
       "upload": false
     },
     "ar02": {
-      "host": "peertube601.pocketnet.app",
+      "host": "peertube602.pocketnet.app",
       "upload": false,
       "archiveDouble": true
     },
@@ -916,14 +916,16 @@
       ]
     },
     "s62": {
-      "archived": false,
+      "archived": [
+        "ar02"
+      ],
       "list": [
         {
           "host": "peertube601.pocketnet.app",
-          "ip": "185.148.147.143",
-          "upload": true,
+          "ip": "185.148.147.59",
+          "upload": false,
           "special": false,
-          "online": true
+          "online": false
         }
       ]
     },
@@ -1096,6 +1098,18 @@
           "upload": false,
           "special": true,
           "online": false
+        }
+      ]
+    },
+    "s76": {
+      "archived": false,
+      "list": [
+        {
+          "host": "peertube602.pocketnet.app",
+          "ip": "185.148.147.59",
+          "upload": true,
+          "online": true,
+          "special": false
         }
       ]
     },
