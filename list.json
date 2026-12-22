@@ -1124,6 +1124,18 @@
           "online": true
         }
       ]
+    },
+    "s77": {
+      "archived": false,
+      "list": [
+        {
+          "host": "peertube3503.pocketnet.app",
+          "ip": "185.148.146.11",
+          "online": true,
+          "upload": true,
+          "special": true
+        }
+      ]
     }
   }
 }
